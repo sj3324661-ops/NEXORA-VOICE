@@ -1,0 +1,10 @@
+{
+  "name": "NEXORA VOICE",
+  "short_name": "NEXORA",
+  "description": "Online Voice to Hindi Text Assistant",
+  "start_url": "/NEXORA-VOICE/",
+  "scope": "/NEXORA-VOICE/",
+  "display": "standalone",
+  "background_color": "#071b12",
+  "theme_color": "#00c853"
+}
