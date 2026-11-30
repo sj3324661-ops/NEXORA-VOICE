@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXORA Voice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>💚 NEXORA VOICE</h2>
+  <p>Voice to Hindi Text</p>
+</header>
+
+<main>
+  <div class="status">
+    ● Online Voice Assistant
+  </div>
+
+  <div class="language">
+    <label>भाषा चुनें</label>
+    <select id="language">
+      <option value="hi-IN">हिंदी</option>
+      <option value="en-IN">English</option>
+    </select>
+  </div>
+
+  <div class="mic-area">
+    <button id="micButton">🎙️</button>
+    <p id="status">बोलने के लिए तैयार</p>
+  </div>
+
+  <div class="output">
+    <h3>आपकी आवाज का टेक्स्ट</h3>
+    <textarea id="result" placeholder="आप जो बोलेंगे, यहाँ लिखा जाएगा..."></textarea>
+  </div>
+
+  <div class="buttons">
+    <button id="copyButton">📋 Copy</button>
+    <button id="saveButton">💾 Save</button>
+    <button id="clearButton">🗑️ Clear</button>
+  </div>
+
+  <section class="history">
+    <h3>📚 Voice History</h3>
+    <div id="historyList">
+      <p>अभी कोई History नहीं है।</p>
+    </div>
+    <button id="clearHistory">History Clear</button>
+  </section>
+</main>
+
+<footer>
+  NEXORA AI TECHNOLOGIES
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
